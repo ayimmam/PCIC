@@ -11,6 +11,7 @@ const Home = lazy(() => import("@/pages/Home"));
 const Login = lazy(() => import("@/pages/Login"));
 const Onboarding = lazy(() => import("@/pages/Onboarding"));
 const PeakProjects = lazy(() => import("@/pages/PeakProjects"));
+const HackathonProjects = lazy(() => import("@/pages/HackathonProjects"));
 const Dashboard = lazy(() => import("@/pages/Dashboard"));
 const Events = lazy(() => import("@/pages/Events"));
 const Members = lazy(() => import("@/pages/Members"));
@@ -197,6 +198,7 @@ export default function App() {
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<Navigate to="/login?mode=signup" replace />} />
       <Route path="/peak-projects" element={<PeakProjects />} />
+      <Route path="/hackathon-projects" element={<HackathonProjects />} />
       <Route path="/events/project-showcase-semester-kickoff-2026" element={<ShowcaseEvent />} />
       <Route path="/events/project-showcase-semester-kickoff-2026/check-in" element={<ProtectedRoute><ShowcaseScanner /></ProtectedRoute>} />
       <Route path="/check-in" element={<ProtectedRoute><ShowcaseScanner /></ProtectedRoute>} />

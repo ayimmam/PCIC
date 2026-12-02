@@ -26,7 +26,7 @@ export default function Home() {
     <header className="border-b border-white/10">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5" aria-label="Main navigation">
         <a href="/" className="flex items-center gap-3"><span className="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-orange-400 to-cyan-500 text-lg font-black">⌃</span><span className="text-sm font-black leading-tight tracking-[0.16em]">PEAK<br />CRAFT</span></a>
-        <div className="hidden items-center gap-7 text-sm text-slate-200 md:flex"><a href="#about">About</a><a href="#domains">Domains</a><a href="#stories">Our year</a><a href="/peak-projects">Projects</a></div>
+        <div className="hidden items-center gap-5 text-sm text-slate-200 md:flex"><a href="#about">About</a><a href="#domains">Domains</a><a href="#stories">Our year</a><a href="/peak-projects">Projects</a><a href="/hackathon-projects/">Hackathon projects</a></div>
         <a href={isAuthenticated ? "/dashboard" : "/login"} className="rounded-full border border-cyan-300 px-5 py-2 text-sm font-bold text-cyan-200 hover:bg-cyan-300 hover:text-slate-950">{isAuthenticated ? "Dashboard" : "Member login"}</a>
       </nav>
     </header>
@@ -46,6 +46,16 @@ export default function Home() {
       </section>
 
       {upcoming && <section className="bg-orange-400 px-5 py-12 text-slate-950" aria-label="Featured event"><div className="mx-auto flex max-w-7xl flex-col gap-8 lg:flex-row lg:items-center lg:justify-between"><div><p className="text-xs font-black uppercase tracking-[0.2em]">This Friday · Featured event</p><h2 className="mt-3 text-3xl font-black sm:text-4xl">PeakCraft Project Showcase & Semester Kick-Off</h2><p className="mt-3 max-w-2xl">2nd and 3rd-year Informatics students: bring your curiosity and fresh semester energy.</p><div className="mt-5 flex flex-wrap gap-5 text-sm font-semibold"><span className="flex items-center gap-2"><CalendarDays size={18} /> Oct 16 · 1:30–4:30 PM</span><span className="flex items-center gap-2"><MapPin size={18} /> IoT Hall, 003</span><span>6/02/2019 E.C.</span></div><p className="mt-3 text-sm">200 seats · RSVP required · no walk-ins</p></div><a href="/events/project-showcase-semester-kickoff-2026" className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-slate-950 px-7 py-4 font-bold text-white hover:bg-slate-800">Reserve your seat <ArrowRight size={18} /></a></div></section>}
+
+      <section className="bg-[#0b234a] px-5 py-12" aria-labelledby="hackathon-heading">
+        <div className="mx-auto flex max-w-7xl flex-col items-start gap-5 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 id="hackathon-heading" className="text-3xl font-black">Open Source for Africa Hackathon</h2>
+            <p className="mt-2 text-slate-300">Explore seven projects built by students at Hawassa University.</p>
+          </div>
+          <a href="/hackathon-projects/" className="inline-flex shrink-0 items-center gap-2 rounded-full bg-orange-400 px-6 py-3 font-bold text-slate-950 hover:bg-orange-300">View hackathon projects <ArrowRight size={18} aria-hidden="true" /></a>
+        </div>
+      </section>
 
       <section id="about" className="px-5 py-24"><div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2"><div><p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-300">What we do</p><h2 className="mt-4 text-4xl font-black sm:text-5xl">Learn by building. Grow by sharing.</h2></div><div className="space-y-5 text-lg leading-relaxed text-slate-300"><p>Peak Craft brings Informatics students together around hands-on projects, domain learning, mentorship, career readiness, and outreach.</p><p>Members work across domains, learn practical tools, and carry ideas from first sketch to finished project.</p></div></div></section>
 
